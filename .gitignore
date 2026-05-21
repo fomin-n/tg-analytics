@@ -1,0 +1,14 @@
+.env
+.env~
+..env.un~
+*.session
+*.session-journal
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+node_modules/
+*.egg-info/
+.DS_Store
+backend/data/
+*.log

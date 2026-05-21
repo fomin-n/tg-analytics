@@ -1,0 +1,632 @@
+channels:
+  # ── original channels ─────────────────────────────────────────────────────
+  - username: moscowach
+    url: https://t.me/moscowach
+    display_name: Moscow Ach
+    enabled: true
+
+  - username: mash
+    url: https://t.me/mash
+    display_name: Mash
+    enabled: true
+
+  - username: rian_ru
+    url: https://t.me/rian_ru
+    display_name: РИА Новости
+    enabled: true
+
+  - username: mosguru
+    url: https://t.me/mosguru
+    display_name: Москва Главная
+    enabled: true
+
+  - username: moscowmap
+    url: https://t.me/moscowmap
+    display_name: Карта Москвы
+    enabled: true
+
+  - username: moscow
+    url: https://t.me/moscow
+    display_name: Москва
+    enabled: true
+
+  - username: ostorozhno_novosti
+    url: https://t.me/ostorozhno_novosti
+    display_name: Осторожно, новости
+    enabled: true
+
+  - username: rhymestg
+    url: https://t.me/rhymestg
+    display_name: Рифмы и Панчи
+    enabled: true
+
+  - username: pravdadirty
+    url: https://t.me/pravdadirty
+    display_name: Правда Dirty
+    enabled: true
+
+  - username: meduzalive
+    url: https://t.me/meduzalive
+    display_name: Meduza
+    enabled: true
+
+  - username: varlamov_news
+    url: https://t.me/varlamov_news
+    display_name: Варламов
+    enabled: true
+
+  - username: gosuslugi
+    url: https://t.me/gosuslugi
+    display_name: Госуслуги
+    enabled: true
+
+  - username: moskva_only
+    url: https://t.me/moskva_only
+    display_name: Москва Только
+    enabled: true
+
+  - username: rt_russian
+    url: https://t.me/rt_russian
+    display_name: RT на русском
+    enabled: true
+
+  - username: rbc_news
+    url: https://t.me/rbc_news
+    display_name: РБК
+    enabled: true
+
+  - username: nmshhub
+    url: https://t.me/nmshhub
+    display_name: NMSH Hub
+    enabled: true
+
+  - username: kontext_channel
+    url: https://t.me/kontext_channel
+    display_name: Kontekst
+    enabled: true
+
+  - username: Ateobreaking
+    url: https://t.me/Ateobreaking
+    display_name: Ateo Breaking
+    enabled: true
+
+  - username: tass_agency
+    url: https://t.me/tass_agency
+    display_name: ТАСС
+    enabled: true
+
+  - username: infomoscow24
+    url: https://t.me/infomoscow24
+    display_name: Инфомосква 24
+    enabled: true
+
+  - username: sashakots
+    url: https://t.me/sashakots
+    display_name: Саша Котс
+    enabled: true
+
+  - username: tele_eve
+    url: https://t.me/tele_eve
+    display_name: Tele Eve
+    enabled: true
+
+  - username: tvrain
+    url: https://t.me/tvrain
+    display_name: Дождь
+    enabled: true
+
+  - username: bbcrussian
+    url: https://t.me/bbcrussian
+    display_name: BBC Русская служба
+    enabled: true
+
+  # ── new channels ──────────────────────────────────────────────────────────
+  - username: RKadyrov_95
+    url: https://t.me/RKadyrov_95
+    display_name: RKadyrov_95
+    enabled: true
+
+  - username: vv_volodin
+    url: https://t.me/vv_volodin
+    display_name: vv_volodin
+    enabled: true
+
+  - username: ekaterina_mizulina
+    url: https://t.me/ekaterina_mizulina
+    display_name: ekaterina_mizulina
+    enabled: true
+
+  - username: MariaVladimirovnaZakharova
+    url: https://t.me/MariaVladimirovnaZakharova
+    display_name: MariaVladimirovnaZakharova
+    enabled: true
+
+  - username: davankov
+    url: https://t.me/davankov
+    display_name: davankov
+    enabled: true
+
+  - username: Hinshtein
+    url: https://t.me/Hinshtein
+    display_name: Hinshtein
+    enabled: true
+
+  - username: slutsky_l
+    url: https://t.me/slutsky_l
+    display_name: slutsky_l
+    enabled: true
+
+  - username: razvozhaev
+    url: https://t.me/razvozhaev
+    display_name: razvozhaev
+    enabled: true
+
+  - username: igor_artamonov48
+    url: https://t.me/igor_artamonov48
+    display_name: igor_artamonov48
+    enabled: true
+
+  - username: gubernator_46
+    url: https://t.me/gubernator_46
+    display_name: gubernator_46
+    enabled: true
+
+  - username: solodovnikovia
+    url: https://t.me/solodovnikovia
+    display_name: solodovnikovia
+    enabled: true
+
+  - username: MedvedevVesti
+    url: https://t.me/MedvedevVesti
+    display_name: MedvedevVesti
+    enabled: true
+
+  - username: Yuri_Slusar
+    url: https://t.me/Yuri_Slusar
+    display_name: Yuri_Slusar
+    enabled: true
+
+  - username: thegraschenkov
+    url: https://t.me/thegraschenkov
+    display_name: thegraschenkov
+    enabled: true
+
+  - username: mironovonline
+    url: https://t.me/mironovonline
+    display_name: mironovonline
+    enabled: true
+
+  - username: gusev_36
+    url: https://t.me/gusev_36
+    display_name: gusev_36
+    enabled: true
+
+  - username: busargin_r
+    url: https://t.me/busargin_r
+    display_name: busargin_r
+    enabled: true
+
+  - username: Aksenov82
+    url: https://t.me/Aksenov82
+    display_name: Aksenov82
+    enabled: true
+
+  - username: sskarnaukhov
+    url: https://t.me/sskarnaukhov
+    display_name: sskarnaukhov
+    enabled: true
+
+  - username: vorobiev_live
+    url: https://t.me/vorobiev_live
+    display_name: vorobiev_live
+    enabled: true
+
+  - username: Duntsova
+    url: https://t.me/Duntsova
+    display_name: Duntsova
+    enabled: true
+
+  - username: a_beglov
+    url: https://t.me/a_beglov
+    display_name: a_beglov
+    enabled: true
+
+  - username: BorisNadezhdin
+    url: https://t.me/BorisNadezhdin
+    display_name: BorisNadezhdin
+    enabled: true
+
+  - username: PushilinDenis
+    url: https://t.me/PushilinDenis
+    display_name: PushilinDenis
+    enabled: true
+
+  - username: partynewpeople
+    url: https://t.me/partynewpeople
+    display_name: partynewpeople
+    enabled: true
+
+  - username: drozdenko_au_lo
+    url: https://t.me/drozdenko_au_lo
+    display_name: drozdenko_au_lo
+    enabled: true
+
+  - username: solntsev_official
+    url: https://t.me/solntsev_official
+    display_name: solntsev_official
+    enabled: true
+
+  - username: Klychkov_Andrey
+    url: https://t.me/Klychkov_Andrey
+    display_name: Klychkov_Andrey
+    enabled: true
+
+  - username: rustamminnikhanov
+    url: https://t.me/rustamminnikhanov
+    display_name: rustamminnikhanov
+    enabled: true
+
+  - username: kashinguru
+    url: https://t.me/kashinguru
+    display_name: kashinguru
+    enabled: true
+
+  - username: kravchenko_glava_nvrsk
+    url: https://t.me/kravchenko_glava_nvrsk
+    display_name: kravchenko_glava_nvrsk
+    enabled: true
+
+  - username: kondratyevvi
+    url: https://t.me/kondratyevvi
+    display_name: kondratyevvi
+    enabled: true
+
+  - username: matveevkomment
+    url: https://t.me/matveevkomment
+    display_name: matveevkomment
+    enabled: true
+
+  - username: agurulev
+    url: https://t.me/agurulev
+    display_name: agurulev
+    enabled: true
+
+  - username: evstupin
+    url: https://t.me/evstupin
+    display_name: evstupin
+    enabled: true
+
+  - username: filimonov_official
+    url: https://t.me/filimonov_official
+    display_name: filimonov_official
+    enabled: true
+
+  - username: SALDO_VGA
+    url: https://t.me/SALDO_VGA
+    display_name: SALDO_VGA
+    enabled: true
+
+  - username: ryabseva_zhanna
+    url: https://t.me/ryabseva_zhanna
+    display_name: ryabseva_zhanna
+    enabled: true
+
+  - username: petr_tolstoy
+    url: https://t.me/petr_tolstoy
+    display_name: petr_tolstoy
+    enabled: true
+
+  - username: sbagdasarov
+    url: https://t.me/sbagdasarov
+    display_name: sbagdasarov
+    enabled: true
+
+  - username: deputatEkaterina
+    url: https://t.me/deputatEkaterina
+    display_name: deputatEkaterina
+    enabled: true
+
+  - username: gutenev_vv
+    url: https://t.me/gutenev_vv
+    display_name: gutenev_vv
+    enabled: true
+
+  - username: alexey_pushkov
+    url: https://t.me/alexey_pushkov
+    display_name: alexey_pushkov
+    enabled: true
+
+  - username: melikov05
+    url: https://t.me/melikov05
+    display_name: melikov05
+    enabled: true
+
+  - username: nechaev_official
+    url: https://t.me/nechaev_official
+    display_name: nechaev_official
+    enabled: true
+
+  - username: limarenko_official
+    url: https://t.me/limarenko_official
+    display_name: limarenko_official
+    enabled: true
+
+  - username: radiyhabirov
+    url: https://t.me/radiyhabirov
+    display_name: radiyhabirov
+    enabled: true
+
+  - username: voroshilov_dm
+    url: https://t.me/voroshilov_dm
+    display_name: voroshilov_dm
+    enabled: true
+
+  - username: mariabutina
+    url: https://t.me/mariabutina
+    display_name: mariabutina
+    enabled: true
+
+  - username: RealSardana
+    url: https://t.me/RealSardana
+    display_name: RealSardana
+    enabled: true
+
+  - username: VA_Nikonov
+    url: https://t.me/VA_Nikonov
+    display_name: VA_Nikonov
+    enabled: true
+
+  - username: TatianaButskaya
+    url: https://t.me/TatianaButskaya
+    display_name: TatianaButskaya
+    enabled: true
+
+  - username: yakemenko
+    url: https://t.me/yakemenko
+    display_name: yakemenko
+    enabled: true
+
+  - username: webstrangler
+    url: https://t.me/webstrangler
+    display_name: webstrangler
+    enabled: true
+
+  - username: aleksandr_shuvaev
+    url: https://t.me/aleksandr_shuvaev
+    display_name: aleksandr_shuvaev
+    enabled: true
+
+  - username: big3russia
+    url: https://t.me/big3russia
+    display_name: big3russia
+    enabled: true
+
+  - username: ainemkin
+    url: https://t.me/ainemkin
+    display_name: ainemkin
+    enabled: true
+
+  - username: Anna_Jurjevna
+    url: https://t.me/Anna_Jurjevna
+    display_name: Anna_Jurjevna
+    enabled: true
+
+  - username: deputatdvkuznetsov
+    url: https://t.me/deputatdvkuznetsov
+    display_name: deputatdvkuznetsov
+    enabled: true
+
+  - username: zhirinovskylive
+    url: https://t.me/zhirinovskylive
+    display_name: zhirinovskylive
+    enabled: true
+
+  - username: DeputatGoryacheva
+    url: https://t.me/DeputatGoryacheva
+    display_name: DeputatGoryacheva
+    enabled: true
+
+  - username: burmatoff
+    url: https://t.me/burmatoff
+    display_name: burmatoff
+    enabled: true
+
+  - username: sergeyvostrecov
+    url: https://t.me/sergeyvostrecov
+    display_name: sergeyvostrecov
+    enabled: true
+
+  - username: dumayem
+    url: https://t.me/dumayem
+    display_name: dumayem
+    enabled: true
+
+  - username: zhestyannikov
+    url: https://t.me/zhestyannikov
+    display_name: zhestyannikov
+    enabled: true
+
+  - username: ratmirmavliev
+    url: https://t.me/ratmirmavliev
+    display_name: ratmirmavliev
+    enabled: true
+
+  - username: vsolodovbrief
+    url: https://t.me/vsolodovbrief
+    display_name: vsolodovbrief
+    enabled: true
+
+  - username: andreyklishas
+    url: https://t.me/andreyklishas
+    display_name: andreyklishas
+    enabled: true
+
+  - username: fedorovgd
+    url: https://t.me/fedorovgd
+    display_name: fedorovgd
+    enabled: true
+
+  - username: Degtyarev_Info
+    url: https://t.me/Degtyarev_Info
+    display_name: Degtyarev_Info
+    enabled: true
+
+  - username: avdeev_o_vazhnom
+    url: https://t.me/avdeev_o_vazhnom
+    display_name: avdeev_o_vazhnom
+    enabled: true
+
+  - username: borischernyshov
+    url: https://t.me/borischernyshov
+    display_name: borischernyshov
+    enabled: true
+
+  - username: evraevmikhail
+    url: https://t.me/evraevmikhail
+    display_name: evraevmikhail
+    enabled: true
+
+  - username: artemmetelev
+    url: https://t.me/artemmetelev
+    display_name: artemmetelev
+    enabled: true
+
+  - username: OErohanovaSP
+    url: https://t.me/OErohanovaSP
+    display_name: OErohanovaSP
+    enabled: true
+
+  - username: damir_fattakhov
+    url: https://t.me/damir_fattakhov
+    display_name: damir_fattakhov
+    enabled: true
+
+  - username: vmgere
+    url: https://t.me/vmgere
+    display_name: vmgere
+    enabled: true
+
+  - username: imameev
+    url: https://t.me/imameev
+    display_name: imameev
+    enabled: true
+
+  - username: zaitsev24
+    url: https://t.me/zaitsev24
+    display_name: zaitsev24
+    enabled: true
+
+  - username: samokish
+    url: https://t.me/samokish
+    display_name: samokish
+    enabled: true
+
+  - username: yuriy_shalabaev
+    url: https://t.me/yuriy_shalabaev
+    display_name: yuriy_shalabaev
+    enabled: true
+
+  - username: lbdv4aa
+    url: https://t.me/lbdv4aa
+    display_name: lbdv4aa
+    enabled: true
+
+  - username: o_zanko
+    url: https://t.me/o_zanko
+    display_name: o_zanko
+    enabled: true
+
+  - username: demidov_mger
+    url: https://t.me/demidov_mger
+    display_name: demidov_mger
+    enabled: true
+
+  - username: Rozochkatsvetochek
+    url: https://t.me/Rozochkatsvetochek
+    display_name: Rozochkatsvetochek
+    enabled: true
+
+  - username: Bashankaev
+    url: https://t.me/Bashankaev
+    display_name: Bashankaev
+    enabled: true
+
+  - username: alenaarshinova
+    url: https://t.me/alenaarshinova
+    display_name: alenaarshinova
+    enabled: true
+
+  - username: ilyin_nk
+    url: https://t.me/ilyin_nk
+    display_name: ilyin_nk
+    enabled: true
+
+  - username: aldarovkr
+    url: https://t.me/aldarovkr
+    display_name: aldarovkr
+    enabled: true
+
+  - username: dubrovin38
+    url: https://t.me/dubrovin38
+    display_name: dubrovin38
+    enabled: true
+
+  - username: nilov_official
+    url: https://t.me/nilov_official
+    display_name: nilov_official
+    enabled: true
+
+  - username: zyuganov
+    url: https://t.me/zyuganov
+    display_name: zyuganov
+    enabled: true
+
+  - username: vladislav_kuznecov
+    url: https://t.me/vladislav_kuznecov
+    display_name: vladislav_kuznecov
+    enabled: true
+
+  - username: gr_yavlinsky
+    url: https://t.me/gr_yavlinsky
+    display_name: gr_yavlinsky
+    enabled: true
+
+  - username: eprazdnikov
+    url: https://t.me/eprazdnikov
+    display_name: eprazdnikov
+    enabled: true
+
+  - username: E_V_Kovalchuk
+    url: https://t.me/E_V_Kovalchuk
+    display_name: E_V_Kovalchuk
+    enabled: true
+
+  - username: Evgeniy_Nifantiev
+    url: https://t.me/Evgeniy_Nifantiev
+    display_name: Evgeniy_Nifantiev
+    enabled: true
+
+  - username: aanechaev
+    url: https://t.me/aanechaev
+    display_name: aanechaev
+    enabled: true
+
+  - username: novikov_aa_67
+    url: https://t.me/novikov_aa_67
+    display_name: novikov_aa_67
+    enabled: true
+
+  - username: mvoropaeva
+    url: https://t.me/mvoropaeva
+    display_name: mvoropaeva
+    enabled: true
+
+  - username: va_konstantinov
+    url: https://t.me/va_konstantinov
+    display_name: va_konstantinov
+    enabled: true
+
+  - username: ssmitrohin
+    url: https://t.me/ssmitrohin
+    display_name: ssmitrohin
+    enabled: true
